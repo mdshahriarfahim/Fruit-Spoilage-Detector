@@ -1,0 +1,6 @@
+day,spoilage_area_pct,max_spread_depth_px,hist_correlation_vs_day1,hist_chi_square_vs_day1,spoilage_score,verdict
+day1,0.11,5.0,1.0,0.0,8.06,Early signs of spoilage
+day2,0.34,7.99,0.9998250296639768,0.1,12.99,Moderate spoilage
+day3,0.6,8.79,0.9997178456147086,0.13,14.42,Moderate spoilage
+day4,2.36,15.18,0.9982864211741156,2.81,25.71,Heavily spoiled - discard
+day5,4.08,18.98,0.9951275862768747,0.89,32.81,Heavily spoiled - discard
